@@ -9,7 +9,7 @@ from app.schema.persona_schema import ListaPersonaRespuesta, PersonaRegistro, Pe
 router = APIRouter(prefix="/api/persona", tags=["persona"])
 persona_controller = PersonaController()
 
-@router.post("/", response_model=PersonaRespuesta)
+@router.post("/", response_model=PersonaRespuesta, status_code=201)
 async def crear_persona(persona: PersonaRegistro) -> PersonaRespuesta:
     return persona_controller.crear_persona(persona)
 
