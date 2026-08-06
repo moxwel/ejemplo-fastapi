@@ -1,0 +1,8 @@
+fastapi~=0.121
+uvicorn~=0.38
+python-dotenv~=1.2
+pytest~=8.4
+pytest-asyncio~=1.2
+requests~=2.32
+logging~=0.4.9
+httpx2>=2.0.0

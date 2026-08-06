@@ -1,0 +1,18 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "nombre": "Max",
+      "apellido": "Sep",
+      "edad": 26,
+      "clave": 123456
+    },
+    {
+      "id": 2,
+      "nombre": "Coso",
+      "apellido": "Cosa",
+      "edad": 43,
+      "clave": 432153
+    }
+  ]
+}
